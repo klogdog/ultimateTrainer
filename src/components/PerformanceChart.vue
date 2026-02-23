@@ -54,7 +54,7 @@
 
     <!-- Weak spots panel -->
     <div v-if="training.weakSpots.length" class="weak-panel">
-      <div class="weak-title">⚠ Weak Spots (&lt; 70% accuracy)</div>
+      <div class="weak-title">⚠ Weak Spots (< 70% accuracy)</div>
       <div
         v-for="ws in training.weakSpots"
         :key="ws.key"
